@@ -25,3 +25,13 @@
 ## Followers:
 * Users can follow and unfollow other users
 * Users can see a list of the users they are following
+
+### Upcoming Features
+
+## Search
+
+* Users can search for photos based on tags
+
+## Albums
+
+* Users can view, create, edit and delete photo albums
