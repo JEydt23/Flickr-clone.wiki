@@ -8,7 +8,7 @@
 * As a user, I want to be able to upload my photos to the site.
 * As a user, I want to be able to edit and delete photos I have uploaded to the site.
 * As a user, I want to be able to share my photos with other users and make them public for anyone to see.
-* As a user, I want to be able to view other users' profiles and photos.
+* As a user, I want to be able to view other users' photos.
 
 ## Comments
 * As a user, I want to be able to leave comments on other users' photos.
